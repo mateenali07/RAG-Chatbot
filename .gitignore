@@ -1,0 +1,17 @@
+# Large files
+chroma_db/
+AI.pdf
+
+# Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+venv/
+env/
+
+# Streamlit specific
+.streamlit/
